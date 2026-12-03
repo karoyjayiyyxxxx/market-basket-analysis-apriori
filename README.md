@@ -25,7 +25,7 @@ Key Concepts in this Code:
 
 1.  Clone the repository
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/market-basket-analysis-apriori.git](https://github.com/YOUR_USERNAME/market-basket-analysis-apriori.git)
+    git clone https://github.com/karoyjayiyyxxxx/market-basket-analysis-apriori.git
     cd market-basket-analysis-apriori
     ```
 
@@ -35,16 +35,17 @@ Key Concepts in this Code:
     ```
 
 3.  Prepare Data
-    Ensure `Market_Basket_Optimisation.csv` is in the project directory. This dataset should contain transaction data without a header row.
+    `Market_Basket_Optimisation.csv` is already included in the `關聯法則/` folder. This dataset should contain transaction data without a header row.
 
 4.  Run the Analysis
     ```bash
-    python main.py
+    cd 關聯法則
+    python 關聯法則.py
     ```
 
 ## ⚙️ Configuration
 
-You can tweak the parameters in `main.py` to change the strictness of the rules:
+You can tweak the parameters in `關聯法則/關聯法則.py` to change the strictness of the rules:
 
 ```python
 rules = apriori(transactions, 
